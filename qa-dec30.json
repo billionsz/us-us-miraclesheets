@@ -1,0 +1,21 @@
+{
+  "site": "us-us-miraclesheets",
+  "dashes": 0,
+  "em_dashes": 0,
+  "en_dashes": 0,
+  "spaced_hyphens": 0,
+  "banned_count": 0,
+  "banned_hits": [],
+  "missing_stops_count": 0,
+  "missing_stops_sample": [],
+  "prefix_dupes": [],
+  "excl_in_p": 0,
+  "missing_imgs": [],
+  "max_sibling_overlap": 8.94,
+  "sibling_overlaps": {
+    "en-us-miraclesheets": 8.94,
+    "us-en-miraclesheets": 5.58
+  },
+  "identical_sents": {},
+  "word_count": 1990
+}
