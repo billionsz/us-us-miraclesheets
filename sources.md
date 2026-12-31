@@ -29,3 +29,7 @@
 - Care tip from reviews: wash cold on gentle with mild detergent, skip liquid fabric softener and bleach, and tumble dry low.
 - Standard set includes 1 deep-pocket fitted sheet, 1 flat sheet, and 2 pillowcases (1 for Twin; 2 fitted sheets for Split King).
 - Direct USA bundle pricing: 1 Set ($109), 2 Sets ($199 total, $99.50/set), 3 Sets ($279 total, $93/set) with free US shipping, 3 complimentary towels (1 bath, 2 face) on current offers, and a 100-night trial guarantee.
+
+## Dec 31 update (2026-12-31)
+- Title kept in USA Website format
+- Official/public review source: https://try.miraclebrand.co/sheets/ksp-v18
